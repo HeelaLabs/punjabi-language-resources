@@ -1,0 +1,2486 @@
+{
+  "language": "punjabi",
+  "count": 310,
+  "resources": [
+    {
+      "title": "A Technique for Segmentation of Gurmukhi Text",
+      "url": "https://doi.org/10.1007/3-540-44692-3_24",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2001",
+      "license": null
+    },
+    {
+      "title": "A Complete OCR System for Gurmukhi Script",
+      "url": "https://doi.org/10.1007/3-540-70659-3_37",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2002",
+      "license": null
+    },
+    {
+      "title": "First Language Panjabi Development",
+      "url": "https://doi.org/10.1007/978-1-4899-2855-9_4",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "1989",
+      "license": null
+    },
+    {
+      "title": "A Complete Machine-Printed Gurmukhi OCR System",
+      "url": "https://doi.org/10.1007/978-1-84800-330-9_3",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2009",
+      "license": null
+    },
+    {
+      "title": "Spectral Features Based Spoken Dialect Identification for Punjabi Language",
+      "url": "https://doi.org/10.1007/978-3-031-58495-4_25",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2024",
+      "license": null
+    },
+    {
+      "title": "Automatic Stemming of Words for Punjabi Language",
+      "url": "https://doi.org/10.1007/978-3-319-04960-1_7",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2014",
+      "license": null
+    },
+    {
+      "title": "POS Word Class Based Categorization of Gurmukhi Language Stemmed Stop Words",
+      "url": "https://doi.org/10.1007/978-3-319-30927-9_1",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2016",
+      "license": null
+    },
+    {
+      "title": "A Novel Method to Segment Online Gurmukhi Script",
+      "url": "https://doi.org/10.1007/978-3-642-19403-0_1",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2011",
+      "license": null
+    },
+    {
+      "title": "Dewarping Machine Printed Documents of Gurmukhi Script",
+      "url": "https://doi.org/10.1007/978-3-642-19403-0_19",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2011",
+      "license": null
+    },
+    {
+      "title": "A Transliteration Based Word Segmentation System for Shahmukhi Script",
+      "url": "https://doi.org/10.1007/978-3-642-19403-0_22",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2011",
+      "license": null
+    },
+    {
+      "title": "Cascading Style Sheet Styling Issues in Punjabi Language",
+      "url": "https://doi.org/10.1007/978-3-642-19403-0_41",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2011",
+      "license": null
+    },
+    {
+      "title": "Preprocessing Phase of Punjabi Language Text Summarization",
+      "url": "https://doi.org/10.1007/978-3-642-19403-0_43",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2011",
+      "license": null
+    },
+    {
+      "title": "A System for Online Gurmukhi Script Recognition",
+      "url": "https://doi.org/10.1007/978-3-642-19403-0_52",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2011",
+      "license": null
+    },
+    {
+      "title": "Text-To-Speech Synthesis System for Punjabi Language",
+      "url": "https://doi.org/10.1007/978-3-642-19403-0_54",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2011",
+      "license": null
+    },
+    {
+      "title": "Building a parallel corpus of English/Panjabi",
+      "url": "https://doi.org/10.1007/978-94-017-2535-4_17",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2000",
+      "license": null
+    },
+    {
+      "title": "Punjabi Language",
+      "url": "https://doi.org/10.1007/978-94-024-0846-1_100175",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2017",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi Script",
+      "url": "https://doi.org/10.1007/978-94-024-0846-1_551",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2017",
+      "license": null
+    },
+    {
+      "title": "Benchmark Datasets for Offline Handwritten Gurmukhi Script Recognition",
+      "url": "https://doi.org/10.1007/978-981-13-9361-7_13",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2019",
+      "license": null
+    },
+    {
+      "title": "A Decision Tree Based Supervised Program Interpretation Technique for Gurmukhi Language",
+      "url": "https://doi.org/10.1007/978-981-15-5830-6_30",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2020",
+      "license": null
+    },
+    {
+      "title": "Query Relational Databases in Punjabi Language",
+      "url": "https://doi.org/10.1007/978-981-15-6876-3_26",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020-08-20",
+      "license": null
+    },
+    {
+      "title": "Anomalies in Punjabi Language WordNet: An IndoWordNet Evaluation",
+      "url": "https://doi.org/10.1007/978-981-16-2164-2_44",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2021-07-22",
+      "license": null
+    },
+    {
+      "title": "Corpus Creation for Anaphora Resolution in Punjabi Language",
+      "url": "https://doi.org/10.1007/978-981-16-8248-3_2",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2022",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi Numerals Recognition Using ANN",
+      "url": "https://doi.org/10.1007/978-981-16-8763-1_30",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2022",
+      "license": null
+    },
+    {
+      "title": "Conversion of Punjabi Sign Language Using Animation",
+      "url": "https://doi.org/10.1007/978-981-19-1122-4_20",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2022",
+      "license": null
+    },
+    {
+      "title": "Punjabi Indian Sign Language Dictionary Using Synthetic Animation",
+      "url": "https://doi.org/10.1007/978-981-19-5292-0_24",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2022-11-25",
+      "license": null
+    },
+    {
+      "title": "Bidirectional Machine Translation for Punjabi-English, Punjabi-Hindi, and Hindi-English Language Pairs",
+      "url": "https://doi.org/10.1007/978-981-19-9876-8_47",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2023",
+      "license": null
+    },
+    {
+      "title": "PURAN: Word Prediction System for Punjabi Language News",
+      "url": "https://doi.org/10.1007/978-981-32-9949-8_26",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2019-10-25",
+      "license": null
+    },
+    {
+      "title": "A post-processor for Gurmukhi OCR",
+      "url": "https://doi.org/10.1007/bf02703315",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2002-02",
+      "license": null
+    },
+    {
+      "title": "Language model based suggestions of next possible Gurmukhi character or word in online handwriting recognition system",
+      "url": "https://doi.org/10.1007/s11042-023-14654-0",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2023-05-09",
+      "license": null
+    },
+    {
+      "title": "UNLization of Punjabi text for natural language processing applications",
+      "url": "https://doi.org/10.1007/s12046-018-0824-z",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2018-05-26",
+      "license": null
+    },
+    {
+      "title": "Shahmukhi named entity recognition by using contextualized word embeddings",
+      "url": "https://doi.org/10.1016/j.eswa.2023.120489",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2023-11",
+      "license": null
+    },
+    {
+      "title": "Neural POS tagging of shahmukhi by using contextualized word representations",
+      "url": "https://doi.org/10.1016/j.jksuci.2022.12.004",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2023-01",
+      "license": null
+    },
+    {
+      "title": "Evaluation of Named Entity Features for Punjabi Language",
+      "url": "https://doi.org/10.1016/j.procs.2015.02.007",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2015",
+      "license": null
+    },
+    {
+      "title": "English Words in Panjabi.",
+      "url": "https://doi.org/10.1017/s0041977x00122669",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "1929-06",
+      "license": null
+    },
+    {
+      "title": "Language, politics, and identity: Challenges to the Panjabi language in India",
+      "url": "https://doi.org/10.1080/17448727.2024.2408871",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2024-09-27",
+      "license": null
+    },
+    {
+      "title": "Roman to Gurmukhi Social Media Text Normalization",
+      "url": "https://doi.org/10.1108/ijicc-08-2020-0096",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2020-10-12",
+      "license": null
+    },
+    {
+      "title": "Segmentation of Horizontally Overlapping lines in Printed Gurmukhi Script",
+      "url": "https://doi.org/10.1109/adcom.2006.4289888",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2006-12",
+      "license": null
+    },
+    {
+      "title": "Recognition based classification of Gurmukhi manuscripts",
+      "url": "https://doi.org/10.1109/cdan.2016.7570956",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2016-03",
+      "license": null
+    },
+    {
+      "title": "Online Handwritten Gurmukhi Character Recognition Using Elastic Matching",
+      "url": "https://doi.org/10.1109/cisp.2008.297",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2008",
+      "license": null
+    },
+    {
+      "title": "Fine-Tuning LLaMA 3 for Punjabi (Shahmukhi Script) Question Answering: A QLoRA-Based Low-Resource Approach",
+      "url": "https://doi.org/10.1109/ibcast71075.2026.11761626",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-08",
+      "license": null
+    },
+    {
+      "title": "Handwritten Gurmukhi character recognition",
+      "url": "https://doi.org/10.1109/ic4.2015.7375678",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2015-09",
+      "license": null
+    },
+    {
+      "title": "Stroke based online handwritten Gurmukhi character recognition",
+      "url": "https://doi.org/10.1109/icacci.2016.7732111",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2016-09",
+      "license": null
+    },
+    {
+      "title": "Punjabi Grammar Checker: Automatic Correction of Punjabi Language Sentences Using Transformer",
+      "url": "https://doi.org/10.1109/icccnt61001.2024.10725698",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2024-06-24",
+      "license": null
+    },
+    {
+      "title": "Shape Encoded Post Processing of Gurmukhi OCR",
+      "url": "https://doi.org/10.1109/icdar.2009.180",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2009",
+      "license": null
+    },
+    {
+      "title": "Advancements in optical character recognition for Gurmukhi script",
+      "url": "https://doi.org/10.1109/iciip47207.2019.8985740",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2019-11",
+      "license": null
+    },
+    {
+      "title": "A Gurmukhi script recognition system",
+      "url": "https://doi.org/10.1109/icpr.2000.906135",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": null,
+      "license": null
+    },
+    {
+      "title": "Study of Diverse Machine Translation Systems for Punjabi Language",
+      "url": "https://doi.org/10.1109/icrito56286.2022.9964595",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2022-10-13",
+      "license": null
+    },
+    {
+      "title": "Speech Enhancement for Punjabi Language Using Deep Neural Network",
+      "url": "https://doi.org/10.1109/icsc45622.2019.8938309",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2019-03",
+      "license": null
+    },
+    {
+      "title": "Speech based Retrieval System for Punjabi Language",
+      "url": "https://doi.org/10.1109/icssit.2018.8748597",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2018-12",
+      "license": null
+    },
+    {
+      "title": "Experimental study for Gurmukhi Handwritten Character Recognition",
+      "url": "https://doi.org/10.1109/iot-siu.2019.8777335",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2019-04",
+      "license": null
+    },
+    {
+      "title": "Structural Features for Recognizing Degraded Printed Gurmukhi Script",
+      "url": "https://doi.org/10.1109/itng.2008.223",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2008-04",
+      "license": null
+    },
+    {
+      "title": "On segmentation of words from online handwritten Gurmukhi sentences",
+      "url": "https://doi.org/10.1109/mami.2017.8307870",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2017-12",
+      "license": null
+    },
+    {
+      "title": "Improved Named Entity Tagset for Punjabi Language",
+      "url": "https://doi.org/10.1109/raecs.2014.6799638",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2014-03",
+      "license": null
+    },
+    {
+      "title": "Postal Automation System in Gurmukhi Script using Deep Learning",
+      "url": "https://doi.org/10.1142/s0219467823500055",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2021-12-22",
+      "license": null
+    },
+    {
+      "title": "Line segmentation of handwritten Gurmukhi manuscripts",
+      "url": "https://doi.org/10.1145/2432553.2432568",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2012-12-16",
+      "license": null
+    },
+    {
+      "title": "Offline handwritten Gurmukhi character recognition",
+      "url": "https://doi.org/10.1145/2432553.2432571",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2012-12-16",
+      "license": null
+    },
+    {
+      "title": "A bilingual Gurmukhi-English OCR based on multiple script identifiers and language models",
+      "url": "https://doi.org/10.1145/2505377.2505381",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2013-08-24",
+      "license": null
+    },
+    {
+      "title": "Online Handwritten Gurmukhi Words Recognition",
+      "url": "https://doi.org/10.1145/3282441",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2019-01-09",
+      "license": null
+    },
+    {
+      "title": "Named Entity Recognition and Classification for Punjabi Shahmukhi",
+      "url": "https://doi.org/10.1145/3383306",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020-04-17",
+      "license": null
+    },
+    {
+      "title": "Forward-backward Transliteration of Punjabi Gurmukhi Script Using N-gram Language Model",
+      "url": "https://doi.org/10.1145/3542924",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2022-12-27",
+      "license": null
+    },
+    {
+      "title": "Toshakhana: A Multidimensional Panjabi Corpus in Gurmukhi Script",
+      "url": "https://doi.org/10.1145/3603287.3651197",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2024-04-18",
+      "license": null
+    },
+    {
+      "title": "P (Pococke, Edward (d. 1691) - Punjabi (language))",
+      "url": "https://doi.org/10.1163/1875-3922_q3_eqsim_index_proper_names_p2",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": null,
+      "license": null
+    },
+    {
+      "title": "Assessing the receptive language development of you ng children from Panjabi-speaking homes: the Panjabi Bilingual Version of the Sentence Comprehension Test",
+      "url": "https://doi.org/10.1177/026565908700300204",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "1987-06",
+      "license": null
+    },
+    {
+      "title": "Language change in young Panjabi/English children: implications for bilingual                 language assessment",
+      "url": "https://doi.org/10.1191/0265659003ct254oa",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2003-10",
+      "license": null
+    },
+    {
+      "title": "A Corpus Based Quantitative Analysis of Gurmukhi Script",
+      "url": "https://doi.org/10.1201/9781003224068-12",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2022-02-15",
+      "license": null
+    },
+    {
+      "title": "Offline Handwritten Gurmukhi Character Recognition: A Review",
+      "url": "https://doi.org/10.14257/ijseia.2016.10.5.08",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2016-05-31",
+      "license": null
+    },
+    {
+      "title": "Frontline Publishers of Punjabi Language Books",
+      "url": "https://doi.org/10.14429/djlit.40.04.15811",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020-07-29",
+      "license": null
+    },
+    {
+      "title": "Recurrent Neural Network based Language Modeling for Punjabi ASR",
+      "url": "https://doi.org/10.14445/23488387/ijcse-v7i9p102",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020-09-25",
+      "license": null
+    },
+    {
+      "title": "Recognition of Typewritten Gurmukhi Characters",
+      "url": "https://doi.org/10.1504/ijcaet.2022.10043542",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2022",
+      "license": null
+    },
+    {
+      "title": "Recognition of typewritten Gurmukhi characters",
+      "url": "https://doi.org/10.1504/ijcaet.2022.125710",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2022",
+      "license": null
+    },
+    {
+      "title": "Advancing Deep Learning Techniques for Low-Resource Shahmukhi Punjabi Language Processing",
+      "url": "https://doi.org/10.1504/ijcast.2026.10075028",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026",
+      "license": null
+    },
+    {
+      "title": "Advancing deep learning techniques for low-resource Shahmukhi Punjabi language processing",
+      "url": "https://doi.org/10.1504/ijcast.2026.155955",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026",
+      "license": null
+    },
+    {
+      "title": "Language and Identity: The Panjabi Language in Delhi",
+      "url": "https://doi.org/10.1515/ijsl.1978.16.93",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "1978",
+      "license": null
+    },
+    {
+      "title": "Language maintenance or language shift among the Punjabi Sikh community in Malaysia?",
+      "url": "https://doi.org/10.1515/ijsl.2003.026",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2003-01-23",
+      "license": null
+    },
+    {
+      "title": "Panjabi/English language alternation in the early school years",
+      "url": "https://doi.org/10.1515/mult.1992.11.4.355",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "1992",
+      "license": null
+    },
+    {
+      "title": "Punjabi DeConverter for generating Punjabi from Universal Networking Language",
+      "url": "https://doi.org/10.1631/jzus.c1200061",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2013-03",
+      "license": null
+    },
+    {
+      "title": "Handwritten Gurmukhi Digit Recognition System for Small Datasets",
+      "url": "https://doi.org/10.18280/ts.370416",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2020-10-10",
+      "license": null
+    },
+    {
+      "title": "PSMT-eval: A Benchmark Dataset for Machine Translation Evaluation in Punjabi Shahmukhi",
+      "url": "https://doi.org/10.18653/2026.wat-1.1",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026",
+      "license": null
+    },
+    {
+      "title": "ShahiEmotion: A Benchmark Dataset for Punjabi Shahmukhi Emotion Detection",
+      "url": "https://doi.org/10.18653/v1/2026.mellm-1.20",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026",
+      "license": null
+    },
+    {
+      "title": "Advancing NLP for Shahmukhi Punjabi: Word Embedding and Text Classification with a Novel Dataset",
+      "url": "https://doi.org/10.21015/vtcs.v13i1.2093",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2025-04-04",
+      "license": null
+    },
+    {
+      "title": "A Two-Stage Noisy Pre-training and Fine-tuning Pipeline for Low-Resource Named Entity Recognition in Shahmukhi Punjabi",
+      "url": "https://doi.org/10.21015/vtse.v14i2.2371",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-04-10",
+      "license": null
+    },
+    {
+      "title": "A Minimalist Perspective of Interrogatives in the Punjabi Language",
+      "url": "https://doi.org/10.2139/ssrn.4663623",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2023",
+      "license": null
+    },
+    {
+      "title": "Advancing Deep Learning Techniques for Low-Resource Shahmukhi Punjabi Language Processing",
+      "url": "https://doi.org/10.2139/ssrn.5130273",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2025",
+      "license": null
+    },
+    {
+      "title": "Making a Punjabi language documentary film in New Zealand for Punjabi and non-Punjabi audiences",
+      "url": "https://doi.org/10.24135/tekaharoa.v15i1.303",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020-02-25",
+      "license": null
+    },
+    {
+      "title": "Extracting Data Elements from Punjabi Language Query",
+      "url": "https://doi.org/10.26438/ijcse/v6i12.8185",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2018-12-31",
+      "license": null
+    },
+    {
+      "title": "Stemming Software Application of Shahmukhi Script Using Porter’s Algorithm",
+      "url": "https://doi.org/10.26692/surj/2017.12.63",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2017-12-19",
+      "license": null
+    },
+    {
+      "title": "Killing the Nightingale: Punjabi Language on the Altar",
+      "url": "https://doi.org/10.30845/ijll.v11p12",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2024-05-16",
+      "license": null
+    },
+    {
+      "title": "Acquisition of syntax in Panjabi and English",
+      "url": "https://doi.org/10.3109/13682828709019854",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "1987-08",
+      "license": null
+    },
+    {
+      "title": "THE FUTURE OF THE PANJABI LANGUAGE AMIDST INDIA’S NATIONALISTIC CALL FOR ‘ONE NATION, ONE LANGUAGE’",
+      "url": "https://doi.org/10.31219/osf.io/hfz87_v1",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2024-10-07",
+      "license": null
+    },
+    {
+      "title": "A Minimalist Perspective of Interrogatives in the Punjabi Language",
+      "url": "https://doi.org/10.32350/jcct.52.05",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2023-09-28",
+      "license": null
+    },
+    {
+      "title": "Punjabi Language",
+      "url": "https://doi.org/10.32388/pgvhns",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020-02-02",
+      "license": null
+    },
+    {
+      "title": "Text Summarization Technique for Punjabi Language Using Neural Networks",
+      "url": "https://doi.org/10.34028/iajit/18/6/8",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2021",
+      "license": null
+    },
+    {
+      "title": "Design and Validation of the Novel Perso-Arabic Database in Shahmukhi Punjabi Script",
+      "url": "https://doi.org/10.3724/2096-7004.di.2025.0035",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2025-03-01",
+      "license": null
+    },
+    {
+      "title": "Automatic Text Summarization System for Punjabi Language",
+      "url": "https://doi.org/10.4304/jetwi.5.3.257-271",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2013-08-28",
+      "license": null
+    },
+    {
+      "title": "Punjabi as an Anti-establishment Language in Pakistan",
+      "url": "https://doi.org/10.4324/9780429277580-28",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2025-12-29",
+      "license": null
+    },
+    {
+      "title": "Punjabi Language, Literature and Culture",
+      "url": "https://doi.org/10.4324/9781003440628-11",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2023-08-29",
+      "license": null
+    },
+    {
+      "title": "The History of Punjabi Language",
+      "url": "https://doi.org/10.4324/9781003440628-4",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2023-08-29",
+      "license": null
+    },
+    {
+      "title": "Literary Development of Punjabi Language",
+      "url": "https://doi.org/10.4324/9781003440628-5",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2023-08-29",
+      "license": null
+    },
+    {
+      "title": "Panjabi (ii) Playground Agonism, ‘Language Learning’ and the Liminal",
+      "url": "https://doi.org/10.4324/9781315760360-17",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2014-05-01",
+      "license": null
+    },
+    {
+      "title": "Panjabi Language, Scripts and Grammar: A Spatio-temporal Perspective",
+      "url": "https://doi.org/10.4324/9781315760803-10",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2016-08-25",
+      "license": null
+    },
+    {
+      "title": "Panjabi Sounds and Script",
+      "url": "https://doi.org/10.4324/9781315760803-13",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2016-08-25",
+      "license": null
+    },
+    {
+      "title": "Panjabi Grammar in Outline",
+      "url": "https://doi.org/10.4324/9781315760803-16",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2016-08-25",
+      "license": null
+    },
+    {
+      "title": "Appendix 1 Using a Panjabi (Gurmukhi) Dictionary",
+      "url": "https://doi.org/10.4324/9781315760803-31",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2016-08-25",
+      "license": null
+    },
+    {
+      "title": "Estudio basado en corpus sobre el perfil de vocabulario del lenguaje Shahmukhi Punjabi.",
+      "url": "https://doi.org/10.46377/dilemas.v27i1.1582",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2019-08-01",
+      "license": null
+    },
+    {
+      "title": "Identification and Separation of Complex Sentences from Punjabi Language",
+      "url": "https://doi.org/10.5120/11902-7976",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2013-05-17",
+      "license": null
+    },
+    {
+      "title": "Continuous Speech Recognition for Punjabi Language",
+      "url": "https://doi.org/10.5120/12563-9002",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2013-06-26",
+      "license": null
+    },
+    {
+      "title": "Handwritten Gurmukhi Numeral Recognition using Different Feature Sets",
+      "url": "https://doi.org/10.5120/3361-4640",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2011-08-31",
+      "license": null
+    },
+    {
+      "title": "Isolated Handwritten Words Segmentation Techniques in Gurmukhi Script",
+      "url": "https://doi.org/10.5120/547-713",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2010-02-25",
+      "license": null
+    },
+    {
+      "title": "Sentiment Analysis of Political Reviews in Punjabi Language",
+      "url": "https://doi.org/10.5120/ijca2015906297",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2015-09-17",
+      "license": null
+    },
+    {
+      "title": "Word Sense Disambiguation: Enhanced Lesk Approach in Punjabi Language",
+      "url": "https://doi.org/10.5120/ijca2015906938",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2015-11-17",
+      "license": null
+    },
+    {
+      "title": "GFUC: Gurmukhi Font and Unicode Converter",
+      "url": "https://doi.org/10.5120/ijca2015906946",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2015-11-17",
+      "license": null
+    },
+    {
+      "title": "Topic Tracking for Punjabi Language",
+      "url": "https://doi.org/10.5121/cseij.2011.1304",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2011-08-30",
+      "license": null
+    },
+    {
+      "title": "Building a Text-to-Speech System for Punjabi Language",
+      "url": "https://doi.org/10.5121/csit.2017.70806",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2017-06-24",
+      "license": null
+    },
+    {
+      "title": "Pronominal Anaphora Resolution in Punjabi Language",
+      "url": "https://doi.org/10.5121/ijfcst.2014.4408",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2014-07-31",
+      "license": null
+    },
+    {
+      "title": "Analysis of Lecxico-Semantic Relations of Punjabi Shahmukhi Nouns: A Corpus Based Study",
+      "url": "https://doi.org/10.5539/ijel.v9n3p357",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2019-05-29",
+      "license": null
+    },
+    {
+      "title": "Subject mapping of Punjabi language books: a bibliometric study",
+      "url": "https://doi.org/10.56042/alis.v67i4.34755",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020",
+      "license": null
+    },
+    {
+      "title": "Marginalization of Punjabi in Pakistan: Exploring Language",
+      "url": "https://doi.org/10.57239/pjlss-2025-23.2.006",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2025",
+      "license": null
+    },
+    {
+      "title": "Offline Handwritten Gurmukhi Numeral Recognition using Wavelet Transforms",
+      "url": "https://doi.org/10.5815/ijmecs.2012.08.05",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2012-08-14",
+      "license": null
+    },
+    {
+      "title": "Effects Of Punjabi Language On Nasir Shahzad’s Poetry",
+      "url": "https://doi.org/10.58760/dareechaetahqeeq.v5i1.159",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2024-03-29",
+      "license": null
+    },
+    {
+      "title": "Advancing NLP for Underrepresented Languages: A Data-Driven Study on Shahmukhi Punjabi to Retrieve NER, Using RNN and LSTM",
+      "url": "https://doi.org/10.62019/abbdm.v4i4.238",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2024-11-20",
+      "license": null
+    },
+    {
+      "title": "Socioeconomic Factors and Language Variation in Punjabi Speech Communities",
+      "url": "https://doi.org/10.62681/sprypublishers.sjll/1/2/2",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2023-07",
+      "license": null
+    },
+    {
+      "title": "Grammaticalization of Morphological Changes Manifested in Finite Single-word LexicalVerbs in Shahmukhi Punjabi\n\t\t\t\t\t\t\t| Harf-o-sukhan",
+      "url": "https://doi.org/10.66857/1455",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-09-28",
+      "license": null
+    },
+    {
+      "title": "Digital Language Vitality: A Case Study of Punjabi (Shahmukhi) in the Cyber Era",
+      "url": "https://doi.org/10.71281/jals.v3i3.464",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2025-09-17",
+      "license": null
+    },
+    {
+      "title": "Language Shift: A Case of Punjabi Language in Sahiwal District, Pakistan.",
+      "url": "https://doi.org/10.7176/jlll/71-06",
+      "type": "paper",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2020-10",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-character-recognition",
+      "url": "https://github.com/12DishaParmar/gurmukhi-character-recognition",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-09-01",
+      "license": null
+    },
+    {
+      "title": "punjabi-news-classification",
+      "url": "https://github.com/aayush-10k/punjabi-news-classification",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-23",
+      "license": null
+    },
+    {
+      "title": "Neural-network-on-the-Gurmukhi-dataset",
+      "url": "https://github.com/adityamishra5050/Neural-network-on-the-Gurmukhi-dataset",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2023-11-17",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-OCR",
+      "url": "https://github.com/amandeep-punjabi/Gurmukhi-OCR",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-03-08",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-script-anki",
+      "url": "https://github.com/amandeep-r/gurmukhi-script-anki",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-12-01",
+      "license": "MIT"
+    },
+    {
+      "title": "punjabi_news_classification",
+      "url": "https://github.com/arnav-goel121/punjabi_news_classification",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-27",
+      "license": null
+    },
+    {
+      "title": "Digit-Gurmukhi-Recognition-System",
+      "url": "https://github.com/arshdeepk1209-web/Digit-Gurmukhi-Recognition-System",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-04-28",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Handwritten-Digit-Classification",
+      "url": "https://github.com/AYUSH-777/Gurmukhi-Handwritten-Digit-Classification",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2023-04-30",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Manuscript-OCR",
+      "url": "https://github.com/chaitanyasingla018-cloud/Gurmukhi-Manuscript-OCR",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-10-20",
+      "license": null
+    },
+    {
+      "title": "punjabi-ocr",
+      "url": "https://github.com/gurmukhi-repo/punjabi-ocr",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-09-16",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-phonetic-keyboard-layout",
+      "url": "https://github.com/gurs1kh/gurmukhi-phonetic-keyboard-layout",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2019-09-11",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Manuscript-Dataset",
+      "url": "https://github.com/harpalpup/Gurmukhi-Manuscript-Dataset",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-06-16",
+      "license": null
+    },
+    {
+      "title": "fossbilling-flat-punjabi",
+      "url": "https://github.com/hskhalsa1990/fossbilling-flat-punjabi",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-11",
+      "license": "Apache-2.0"
+    },
+    {
+      "title": "gurtype-punjabi-keyboard",
+      "url": "https://github.com/hskhalsa1990/gurtype-punjabi-keyboard",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-23",
+      "license": "MIT"
+    },
+    {
+      "title": "Gurmukhi-AnmolLipi-macOS-Keyboard",
+      "url": "https://github.com/jug-3866/Gurmukhi-AnmolLipi-macOS-Keyboard",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-01-06",
+      "license": null
+    },
+    {
+      "title": "Arabic-Gurmukhi-dictionary",
+      "url": "https://github.com/Jujhar/Arabic-Gurmukhi-dictionary",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2022-05-16",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-word-games",
+      "url": "https://github.com/jujhars13/gurmukhi-word-games",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2025-03-15",
+      "license": "MIT"
+    },
+    {
+      "title": "Gurmukhi_OCR",
+      "url": "https://github.com/kamv123/Gurmukhi_OCR",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2025-08-09",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-mlp-ocr",
+      "url": "https://github.com/kartikjhawar750-png/gurmukhi-mlp-ocr",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-09-25",
+      "license": null
+    },
+    {
+      "title": "panjabi-phonetic-keyboard-XKB",
+      "url": "https://github.com/kirtisinghks/panjabi-phonetic-keyboard-XKB",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2026-03-12",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Handwritten-Digit-Classification",
+      "url": "https://github.com/kkravuri/Gurmukhi-Handwritten-Digit-Classification",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2023-04-28",
+      "license": null
+    },
+    {
+      "title": "Punjabi-live-tv.html",
+      "url": "https://github.com/lalisidhu266-pixel/Punjabi-live-tv.html",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-24",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-transliteration",
+      "url": "https://github.com/lamba/gurmukhi-transliteration",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-03-15",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-digit-classification",
+      "url": "https://github.com/m22ai667-iitj/gurmukhi-digit-classification",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2023-04-29",
+      "license": null
+    },
+    {
+      "title": "Shahmukhi-Morphological-Complexity-Score",
+      "url": "https://github.com/mishaalshahidd-max/Shahmukhi-Morphological-Complexity-Score",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2026-01-18",
+      "license": "MIT"
+    },
+    {
+      "title": "punjabi-nlp-shahmukhi",
+      "url": "https://github.com/MuhammadshoaibTahir/punjabi-nlp-shahmukhi",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-03-19",
+      "license": null
+    },
+    {
+      "title": "shahmukhi-chinese-llm-eval",
+      "url": "https://github.com/MuhammadshoaibTahir/shahmukhi-chinese-llm-eval",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2026-11-16",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-knn-character-recognition",
+      "url": "https://github.com/Palakj2306/gurmukhi-knn-character-recognition",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-09-14",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi_Speech_To_Text",
+      "url": "https://github.com/PrabhGhai/Gurmukhi_Speech_To_Text",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-06-13",
+      "license": null
+    },
+    {
+      "title": "Punjabi-translation",
+      "url": "https://github.com/Raghavk1908/Punjabi-translation",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-09",
+      "license": null
+    },
+    {
+      "title": "punjabi-ocr-translation",
+      "url": "https://github.com/Rajprince15/punjabi-ocr-translation",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-23",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Roman-Transliteration-Dataset",
+      "url": "https://github.com/ReservedSnow673/Gurmukhi-Roman-Transliteration-Dataset",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-02-24",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Font",
+      "url": "https://github.com/sahibgrewal9815/Gurmukhi-Font",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-12-09",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Character-Classification",
+      "url": "https://github.com/Sak-16/Gurmukhi-Character-Classification",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-09-09",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Handwritten-Digit-Classification-Building-neural-network-from-scratch-",
+      "url": "https://github.com/siddharthapramanik771/Gurmukhi-Handwritten-Digit-Classification-Building-neural-network-from-scratch-",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2023-04-29",
+      "license": null
+    },
+    {
+      "title": "Shahmukhi_keyboard",
+      "url": "https://github.com/SilverFennec/Shahmukhi_keyboard",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2026-12-12",
+      "license": null
+    },
+    {
+      "title": "Punjabi-English-Crosslingual-Retrieval",
+      "url": "https://github.com/SmilyJasrotia111/Punjabi-English-Crosslingual-Retrieval",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-27",
+      "license": null
+    },
+    {
+      "title": "punjabi-shahmukhi-nlp-rag",
+      "url": "https://github.com/suhail-datascience-ai/punjabi-shahmukhi-nlp-rag",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-09-18",
+      "license": "MIT"
+    },
+    {
+      "title": "gurmukhi-model-training-data",
+      "url": "https://github.com/surindersingh1699/gurmukhi-model-training-data",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-03-15",
+      "license": null
+    },
+    {
+      "title": "Gurmukhi-Text-Reader",
+      "url": "https://github.com/taran11313/Gurmukhi-Text-Reader",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2025-07-17",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-input",
+      "url": "https://github.com/thehimmat/gurmukhi-input",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-06-24",
+      "license": "MIT"
+    },
+    {
+      "title": "gurmukhi-voice-search",
+      "url": "https://github.com/thehimmat/gurmukhi-voice-search",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2024-12-19",
+      "license": null
+    },
+    {
+      "title": "gurmukhi-voice-search-prototype",
+      "url": "https://github.com/thehimmat/gurmukhi-voice-search-prototype",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-06-24",
+      "license": "MIT"
+    },
+    {
+      "title": "Gurmukhi-Handwritten-Digit-Classification",
+      "url": "https://github.com/ThePinakiRoy/Gurmukhi-Handwritten-Digit-Classification",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2023-04-29",
+      "license": null
+    },
+    {
+      "title": "Punjabi-Shahmukhi-Named-Entity-Recognition",
+      "url": "https://github.com/toqeerehsan/Punjabi-Shahmukhi-Named-Entity-Recognition",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2022-12-24",
+      "license": null
+    },
+    {
+      "title": "Shahmukhi-POS-Tagging",
+      "url": "https://github.com/toqeerehsan/Shahmukhi-POS-Tagging",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2022-09-06",
+      "license": null
+    },
+    {
+      "title": "punjabi-pdf-translator",
+      "url": "https://github.com/Tushar-R-09/punjabi-pdf-translator",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-12-11",
+      "license": null
+    },
+    {
+      "title": "PunjabiWeb-Shahmukhi",
+      "url": "https://github.com/usmanxgit/PunjabiWeb-Shahmukhi",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Shahmukhi",
+      "date": "2026-11-02",
+      "license": null
+    },
+    {
+      "title": "panjabi-philosophical-dictionary-changelog",
+      "url": "https://github.com/virosakala/panjabi-philosophical-dictionary-changelog",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Panjabi",
+      "date": "2026-06-02",
+      "license": null
+    },
+    {
+      "title": "urdu-punjabi-shahmukhi-nlp",
+      "url": "https://github.com/warda-tariqq/urdu-punjabi-shahmukhi-nlp",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Punjabi",
+      "date": "2026-03-28",
+      "license": "MIT"
+    },
+    {
+      "title": "Gurmukhi_OCR_App",
+      "url": "https://github.com/WatheqAlmurisi/Gurmukhi_OCR_App",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-10-24",
+      "license": "MIT"
+    },
+    {
+      "title": "gurmukhi-cnn-ocr",
+      "url": "https://github.com/yrsnagri07/gurmukhi-cnn-ocr",
+      "type": "software",
+      "evidence": "Language in title and relevant topic Gurmukhi",
+      "date": "2026-09-25",
+      "license": "MIT"
+    },
+    {
+      "title": "whisper-large-v3-gurmukhi-lora",
+      "url": "https://huggingface.co/abhi8799/whisper-large-v3-gurmukhi-lora",
+      "type": "model",
+      "evidence": "Language and task Gurmukhi",
+      "date": "2026-06-22",
+      "license": null
+    },
+    {
+      "title": "whisper-large-v3-turbo-gurmukhi-lora",
+      "url": "https://huggingface.co/abhi8799/whisper-large-v3-turbo-gurmukhi-lora",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-06-17",
+      "license": "mit"
+    },
+    {
+      "title": "whisper-small-gurmukhi-lora",
+      "url": "https://huggingface.co/abhi8799/whisper-small-gurmukhi-lora",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-06-16",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "punjabi-news-sentiment-xlm-roberta-v1",
+      "url": "https://huggingface.co/adyarahul/punjabi-news-sentiment-xlm-roberta-v1",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-06-03",
+      "license": null
+    },
+    {
+      "title": "whisper-punjabi-ct2",
+      "url": "https://huggingface.co/AI-pro11/whisper-punjabi-ct2",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-09-26",
+      "license": null
+    },
+    {
+      "title": "wav2vec2-large-xls-r-300m-panjabi-colab",
+      "url": "https://huggingface.co/AlphaNinja27/wav2vec2-large-xls-r-300m-panjabi-colab",
+      "type": "model",
+      "evidence": "Language and task Panjabi",
+      "date": "2022-07-27",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "gemma-2-2b-it-punjabi-finetuned",
+      "url": "https://huggingface.co/amanpreetsingh459/gemma-2-2b-it-punjabi-finetuned",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-11-23",
+      "license": "gemma"
+    },
+    {
+      "title": "gemma-2-2b-punjabi-finetuned",
+      "url": "https://huggingface.co/amanpreetsingh459/gemma-2-2b-punjabi-finetuned",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-11-10",
+      "license": "gemma"
+    },
+    {
+      "title": "gemma-2-2b-punjabi-finetuned-2",
+      "url": "https://huggingface.co/amanpreetsingh459/gemma-2-2b-punjabi-finetuned-2",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-12-07",
+      "license": null
+    },
+    {
+      "title": "gemma-2-2b-punjabi-finetuned-3",
+      "url": "https://huggingface.co/amanpreetsingh459/gemma-2-2b-punjabi-finetuned-3",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-12-18",
+      "license": null
+    },
+    {
+      "title": "gemma-2-2b-punjabi-finetuned-4",
+      "url": "https://huggingface.co/amanpreetsingh459/gemma-2-2b-punjabi-finetuned-4",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-12-29",
+      "license": "gemma"
+    },
+    {
+      "title": "hindko-punjabi-urdu-chatbot",
+      "url": "https://huggingface.co/bisma10/hindko-punjabi-urdu-chatbot",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-06-30",
+      "license": null
+    },
+    {
+      "title": "punjabi",
+      "url": "https://huggingface.co/BuzzASR/punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-09-08",
+      "license": "mit"
+    },
+    {
+      "title": "punjabi-wav2vec-bert-model",
+      "url": "https://huggingface.co/cdactvm/punjabi-wav2vec-bert-model",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-01-24",
+      "license": null
+    },
+    {
+      "title": "w2v-bert-punjabi",
+      "url": "https://huggingface.co/cdactvm/w2v-bert-punjabi",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-01-28",
+      "license": "mit"
+    },
+    {
+      "title": "w2v-bert-punjabi_v2",
+      "url": "https://huggingface.co/cdactvm/w2v-bert-punjabi_v2",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-01-31",
+      "license": "mit"
+    },
+    {
+      "title": "w2vbert-punjabi-quantized",
+      "url": "https://huggingface.co/cdactvm/w2vbert-punjabi-quantized",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-02-05",
+      "license": "mit"
+    },
+    {
+      "title": "whisper-large-v3-punjabi",
+      "url": "https://huggingface.co/cdactvm/whisper-large-v3-punjabi",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-02-28",
+      "license": null
+    },
+    {
+      "title": "bolo-mms-tts-punjabi",
+      "url": "https://huggingface.co/codebucketsolutions/bolo-mms-tts-punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-11-13",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "translate-it2-hindi-punjabi",
+      "url": "https://huggingface.co/COIL-D/translate-it2-hindi-punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-09-29",
+      "license": "mit"
+    },
+    {
+      "title": "translate-nllb-hindi-punjabi",
+      "url": "https://huggingface.co/COIL-D/translate-nllb-hindi-punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-09-29",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "translate-nllb-punjabi-hindi",
+      "url": "https://huggingface.co/COIL-D/translate-nllb-punjabi-hindi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-09-29",
+      "license": "cc-by-nc-4.0"
+    },
+    {
+      "title": "indicwhisper-punjabi-ct2",
+      "url": "https://huggingface.co/cutvideogaps/indicwhisper-punjabi-ct2",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-11-11",
+      "license": "mit"
+    },
+    {
+      "title": "Punjabi_news_sentiment_labelled_dataset",
+      "url": "https://huggingface.co/datasets/adyarahul/Punjabi_news_sentiment_labelled_dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-06-09",
+      "license": null
+    },
+    {
+      "title": "hindko-punjabi-chatbot-dataset",
+      "url": "https://huggingface.co/datasets/bisma10/hindko-punjabi-chatbot-dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-06-30",
+      "license": null
+    },
+    {
+      "title": "punjabi_dataset_v1",
+      "url": "https://huggingface.co/datasets/cdactvm/punjabi_dataset_v1",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-01-28",
+      "license": null
+    },
+    {
+      "title": "punjabi_dataset_v3",
+      "url": "https://huggingface.co/datasets/cdactvm/punjabi_dataset_v3",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-01-28",
+      "license": null
+    },
+    {
+      "title": "punjabi_dataset_v4",
+      "url": "https://huggingface.co/datasets/cdactvm/punjabi_dataset_v4",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-01-28",
+      "license": null
+    },
+    {
+      "title": "IndicTTS_Punjabi",
+      "url": "https://huggingface.co/datasets/chandanmahat0/IndicTTS_Punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-11-25",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "Punjabi_news_sentiment_labelled_dataset",
+      "url": "https://huggingface.co/datasets/Chiraag0306/Punjabi_news_sentiment_labelled_dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-12-23",
+      "license": null
+    },
+    {
+      "title": "punjabi-dataset-test",
+      "url": "https://huggingface.co/datasets/Dominator07/punjabi-dataset-test",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-11-14",
+      "license": null
+    },
+    {
+      "title": "plaintext-wikipedia-full-punjabi",
+      "url": "https://huggingface.co/datasets/ffatty/plaintext-wikipedia-full-punjabi",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-10-14",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "Punjabi_pan_igt_dataset",
+      "url": "https://huggingface.co/datasets/hf-repo-anonymized/Punjabi_pan_igt_dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-12-24",
+      "license": null
+    },
+    {
+      "title": "Punjabi_pnb_igt_dataset",
+      "url": "https://huggingface.co/datasets/hf-repo-anonymized/Punjabi_pnb_igt_dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-12-24",
+      "license": null
+    },
+    {
+      "title": "IndicTTS_Punjabi_verified",
+      "url": "https://huggingface.co/datasets/IhorShevchuk/IndicTTS_Punjabi_verified",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-10-24",
+      "license": null
+    },
+    {
+      "title": "Roleplay-Panjabi",
+      "url": "https://huggingface.co/datasets/jojo-ai-mst/Roleplay-Panjabi",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-10-04",
+      "license": "mit"
+    },
+    {
+      "title": "panjabi-ocr",
+      "url": "https://huggingface.co/datasets/jssaluja/panjabi-ocr",
+      "type": "dataset",
+      "evidence": "Language and task Panjabi",
+      "date": "2025-10-05",
+      "license": null
+    },
+    {
+      "title": "panjabi_eval",
+      "url": "https://huggingface.co/datasets/kdcyberdude/panjabi_eval",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-03-16",
+      "license": "mit"
+    },
+    {
+      "title": "Punjabi_ASR_datasets",
+      "url": "https://huggingface.co/datasets/kdcyberdude/Punjabi_ASR_datasets",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-05-15",
+      "license": null
+    },
+    {
+      "title": "punjabi-tts-dataset",
+      "url": "https://huggingface.co/datasets/KisharXCoder/punjabi-tts-dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-03-11",
+      "license": null
+    },
+    {
+      "title": "Punjabi_pan_igt_dataset",
+      "url": "https://huggingface.co/datasets/lowresource-igt/Punjabi_pan_igt_dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-05-20",
+      "license": null
+    },
+    {
+      "title": "Punjabi_pnb_igt_dataset",
+      "url": "https://huggingface.co/datasets/lowresource-igt/Punjabi_pnb_igt_dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-05-20",
+      "license": null
+    },
+    {
+      "title": "OCR-Bench1000-Punjabi",
+      "url": "https://huggingface.co/datasets/meharuhanzz/OCR-Bench1000-Punjabi",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-09-15",
+      "license": "mit"
+    },
+    {
+      "title": "punjabi-text-corpus-244K-cleaned",
+      "url": "https://huggingface.co/datasets/mgks/punjabi-text-corpus-244K-cleaned",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-12-03",
+      "license": null
+    },
+    {
+      "title": "punjabi_news_classification",
+      "url": "https://huggingface.co/datasets/mlexplorer008/punjabi_news_classification",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-04-23",
+      "license": "mit"
+    },
+    {
+      "title": "amrit-punjabi-own-instruct",
+      "url": "https://huggingface.co/datasets/Nam-toon-studio/amrit-punjabi-own-instruct",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-10-23",
+      "license": null
+    },
+    {
+      "title": "Punjabi-Gurmukhi-Grammar-Correction-Corpus",
+      "url": "https://huggingface.co/datasets/Nam-toon-studio/Punjabi-Gurmukhi-Grammar-Correction-Corpus",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-09-21",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Punjabi-STEM-Frontier-CoT-Corpus",
+      "url": "https://huggingface.co/datasets/Nam-toon-studio/Punjabi-STEM-Frontier-CoT-Corpus",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-09-21",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Punjabi-Studio-Voice-Corpus",
+      "url": "https://huggingface.co/datasets/Nam-toon-studio/Punjabi-Studio-Voice-Corpus",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-08-18",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Sehaj-Gurmukhi-Frontier-Reasoning",
+      "url": "https://huggingface.co/datasets/Nam-toon-studio/Sehaj-Gurmukhi-Frontier-Reasoning",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-08-18",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "punjabi-asr",
+      "url": "https://huggingface.co/datasets/nicsaurabhsharma/punjabi-asr",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2025-12-15",
+      "license": null
+    },
+    {
+      "title": "whisper-punjabi-dataset",
+      "url": "https://huggingface.co/datasets/PharynxAI/whisper-punjabi-dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-12-15",
+      "license": null
+    },
+    {
+      "title": "Panjabi-Classification",
+      "url": "https://huggingface.co/datasets/PolyglotFyp-Mindless/Panjabi-Classification",
+      "type": "dataset",
+      "evidence": "Language and task Panjabi",
+      "date": "2024-07-30",
+      "license": null
+    },
+    {
+      "title": "Punjabi-Sentiment-Classifcation",
+      "url": "https://huggingface.co/datasets/polyglots/Punjabi-Sentiment-Classifcation",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-08-06",
+      "license": null
+    },
+    {
+      "title": "punjabi-sentiment-tagger-stratified",
+      "url": "https://huggingface.co/datasets/polyglots/punjabi-sentiment-tagger-stratified",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-08-13",
+      "license": null
+    },
+    {
+      "title": "punjabi-sentiment-tagger-stratified-codeswitched",
+      "url": "https://huggingface.co/datasets/polyglots/punjabi-sentiment-tagger-stratified-codeswitched",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-09-13",
+      "license": null
+    },
+    {
+      "title": "punjabi-sentiment-tagger-stratified-Translated",
+      "url": "https://huggingface.co/datasets/polyglots/punjabi-sentiment-tagger-stratified-Translated",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-09-12",
+      "license": null
+    },
+    {
+      "title": "punjabi-sentiment-tagger-stratified-transliterated",
+      "url": "https://huggingface.co/datasets/polyglots/punjabi-sentiment-tagger-stratified-transliterated",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-09-14",
+      "license": null
+    },
+    {
+      "title": "kakugo-pan",
+      "url": "https://huggingface.co/datasets/ptrdvn/kakugo-pan",
+      "type": "dataset",
+      "evidence": "Publisher language tag pan",
+      "date": "2026-01-27",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "english_punjabi_translation_cohere_fmt",
+      "url": "https://huggingface.co/datasets/RSHVR/english_punjabi_translation_cohere_fmt",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2025-07-08",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "alpaca-punjabi-cleaned",
+      "url": "https://huggingface.co/datasets/saillab/alpaca-punjabi-cleaned",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-09-20",
+      "license": null
+    },
+    {
+      "title": "alpaca_punjabi_taco",
+      "url": "https://huggingface.co/datasets/saillab/alpaca_punjabi_taco",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-06-04",
+      "license": null
+    },
+    {
+      "title": "audio_tts_description_punjabi",
+      "url": "https://huggingface.co/datasets/SayantanJoker/audio_tts_description_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-15",
+      "license": null
+    },
+    {
+      "title": "punjabi-speech-dataset",
+      "url": "https://huggingface.co/datasets/shunyalabs/punjabi-speech-dataset",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-08-25",
+      "license": null
+    },
+    {
+      "title": "Punjabi_Transliteration_Corpus",
+      "url": "https://huggingface.co/datasets/SLPG/Punjabi_Transliteration_Corpus",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-07-14",
+      "license": null
+    },
+    {
+      "title": "punjabi-conversational-speech",
+      "url": "https://huggingface.co/datasets/SpeechDataAI/punjabi-conversational-speech",
+      "type": "dataset",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-10-10",
+      "license": null
+    },
+    {
+      "title": "IndicTTS_Punjabi",
+      "url": "https://huggingface.co/datasets/SPRINGLab/IndicTTS_Punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-01-27",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "flan_combined_task1005_pib_translation_malayalam_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1005_pib_translation_malayalam_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-02-28",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1007_pib_translation_english_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1007_pib_translation_english_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-05",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1012_pib_translation_punjabi_hindi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1012_pib_translation_punjabi_hindi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-10",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1016_pib_translation_tamil_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1016_pib_translation_tamil_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-10",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1025_pib_translation_bengali_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1025_pib_translation_bengali_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-10",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1029_pib_translation_marathi_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1029_pib_translation_marathi_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-10",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1039_pib_translation_oriya_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1039_pib_translation_oriya_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-03",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1044_pib_translation_punjabi_gujarati",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1044_pib_translation_punjabi_gujarati",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-10",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1051_pib_translation_punjabi_urdu",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1051_pib_translation_punjabi_urdu",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-03",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1052_pib_translation_urdu_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1052_pib_translation_urdu_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-10",
+      "license": null
+    },
+    {
+      "title": "flan_combined_task1066_pib_translation_telugu_punjabi",
+      "url": "https://huggingface.co/datasets/supergoose/flan_combined_task1066_pib_translation_telugu_punjabi",
+      "type": "dataset",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-03-03",
+      "license": null
+    },
+    {
+      "title": "punjabi-hate-speech-muril",
+      "url": "https://huggingface.co/DevxAman/punjabi-hate-speech-muril",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-03-06",
+      "license": "mit"
+    },
+    {
+      "title": "dhee-nxtgen-qwen3-punjabi-v2",
+      "url": "https://huggingface.co/dheeyantra/dhee-nxtgen-qwen3-punjabi-v2",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-11-21",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "BERT-Punjabi",
+      "url": "https://huggingface.co/ebadhussain20/BERT-Punjabi",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-06-22",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Bert_Punjabi",
+      "url": "https://huggingface.co/ebadhussain20/Bert_Punjabi",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-06-15",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "whisper-small-punjabi-1-200steps",
+      "url": "https://huggingface.co/EYEDOL/whisper-small-punjabi-1-200steps",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-04-25",
+      "license": null
+    },
+    {
+      "title": "bharat-punjabi-7b-lora",
+      "url": "https://huggingface.co/FoundryAILabs/bharat-punjabi-7b-lora",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-03-30",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "whisper-large-v3-turbo-gurmukhi-lora",
+      "url": "https://huggingface.co/Garden2006/whisper-large-v3-turbo-gurmukhi-lora",
+      "type": "model",
+      "evidence": "Language and task Gurmukhi",
+      "date": "2026-06-15",
+      "license": "mit"
+    },
+    {
+      "title": "translynx-pakistani-punjabi-whisper-small",
+      "url": "https://huggingface.co/Ghost3454/translynx-pakistani-punjabi-whisper-small",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-06-20",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "punjabi-ctc-seed42",
+      "url": "https://huggingface.co/gurbani-captioning/punjabi-ctc-seed42",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-10-24",
+      "license": null
+    },
+    {
+      "title": "swinv2-ocr-finetuned-panjabi",
+      "url": "https://huggingface.co/HarsimarSingh/swinv2-ocr-finetuned-panjabi",
+      "type": "model",
+      "evidence": "Language and task Panjabi",
+      "date": "2025-01-03",
+      "license": null
+    },
+    {
+      "title": "opus-mt-pa-en",
+      "url": "https://huggingface.co/Helsinki-NLP/opus-mt-pa-en",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2022-03-02",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Puadhi-punjabi-v1",
+      "url": "https://huggingface.co/joban00004/Puadhi-punjabi-v1",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-11-11",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "granite-speech5-470m-gurmukhi-char-v1-sggs-ccer-train-196521-epochs-10-test-2246",
+      "url": "https://huggingface.co/jssaluja/granite-speech5-470m-gurmukhi-char-v1-sggs-ccer-train-196521-epochs-10-test-2246",
+      "type": "model",
+      "evidence": "Publisher language tag pan",
+      "date": "2026-11-26",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "rumble-2-flash-punjabi-sggs-ncer-train-196509-epochs-3-test-2246",
+      "url": "https://huggingface.co/jssaluja/rumble-2-flash-punjabi-sggs-ncer-train-196509-epochs-3-test-2246",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-11-26",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "svara-tts-v1-punjabi-rasa-lora",
+      "url": "https://huggingface.co/jssaluja/svara-tts-v1-punjabi-rasa-lora",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-12-14",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "multilingual-sft-qwen-3-14b-punjabi",
+      "url": "https://huggingface.co/Kalana/multilingual-sft-qwen-3-14b-punjabi",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-08-26",
+      "license": null
+    },
+    {
+      "title": "Whisper-large-v3-turbo-gurmukhi-lora",
+      "url": "https://huggingface.co/KaliNangia/Whisper-large-v3-turbo-gurmukhi-lora",
+      "type": "model",
+      "evidence": "Language and task Gurmukhi",
+      "date": "2026-06-16",
+      "license": null
+    },
+    {
+      "title": "whisper-medium-gurmukhi-lora",
+      "url": "https://huggingface.co/KaliNangia/whisper-medium-gurmukhi-lora",
+      "type": "model",
+      "evidence": "Language and task Gurmukhi",
+      "date": "2026-06-15",
+      "license": null
+    },
+    {
+      "title": "w2v-bert-punjabi",
+      "url": "https://huggingface.co/kdcyberdude/w2v-bert-punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-05-15",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "whisper-large-v3-Punjabi-Version1",
+      "url": "https://huggingface.co/khushi1234455687/whisper-large-v3-Punjabi-Version1",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-09-05",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Whisper-large-v3-Punjabi-Version1-New",
+      "url": "https://huggingface.co/khushi1234455687/Whisper-large-v3-Punjabi-Version1-New",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-09-07",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "whisper-large-v3-turbo-Punjabi-Version1",
+      "url": "https://huggingface.co/khushi1234455687/whisper-large-v3-turbo-Punjabi-Version1",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-12-27",
+      "license": "mit"
+    },
+    {
+      "title": "whisper-large-v3-turbo-Punjabi-Version2",
+      "url": "https://huggingface.co/khushi1234455687/whisper-large-v3-turbo-Punjabi-Version2",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-12-28",
+      "license": null
+    },
+    {
+      "title": "punjabi-question-answering-squad-bert",
+      "url": "https://huggingface.co/l3cube-pune/punjabi-question-answering-squad-bert",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2025-05-10",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "Llama-3.1-8B-Punjabi-Shahmukhi-QA-adapter",
+      "url": "https://huggingface.co/mahnoornaeem47/Llama-3.1-8B-Punjabi-Shahmukhi-QA-adapter",
+      "type": "model",
+      "evidence": "Publisher language tag pnb",
+      "date": "2026-08-19",
+      "license": "llama3.1"
+    },
+    {
+      "title": "whisper-large-v3-punjabi",
+      "url": "https://huggingface.co/meg51/whisper-large-v3-punjabi",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-09-03",
+      "license": null
+    },
+    {
+      "title": "punjabi-bert-ner",
+      "url": "https://huggingface.co/mirfan899/punjabi-bert-ner",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2023-09-13",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "punjabi-distilbert-ner",
+      "url": "https://huggingface.co/mirfan899/punjabi-distilbert-ner",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2023-09-12",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "punjabi-muril-ner",
+      "url": "https://huggingface.co/mirfan899/punjabi-muril-ner",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2023-10-03",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "punjabi-roberta-ner",
+      "url": "https://huggingface.co/mirfan899/punjabi-roberta-ner",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2023-09-11",
+      "license": "mit"
+    },
+    {
+      "title": "punjabi_albert",
+      "url": "https://huggingface.co/mirfan899/punjabi_albert",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2023-09-10",
+      "license": null
+    },
+    {
+      "title": "Punjabi_text_generation_Llama3_8B_instruction",
+      "url": "https://huggingface.co/MISHANM/Punjabi_text_generation_Llama3_8B_instruction",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-11-03",
+      "license": null
+    },
+    {
+      "title": "punjabi_Gemma-2B",
+      "url": "https://huggingface.co/modelsmafia/punjabi_Gemma-2B",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-04-27",
+      "license": null
+    },
+    {
+      "title": "Urdu-Punjabi-V2-GGUF",
+      "url": "https://huggingface.co/mradermacher/Urdu-Punjabi-V2-GGUF",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-01-29",
+      "license": "mit"
+    },
+    {
+      "title": "EveryVoice-OpenBible-Punjabi",
+      "url": "https://huggingface.co/multilingual-tts/EveryVoice-OpenBible-Punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-05-22",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "F5-TTS-OpenBible-Punjabi",
+      "url": "https://huggingface.co/multilingual-tts/F5-TTS-OpenBible-Punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-05-20",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "VITS-OpenBible-Punjabi",
+      "url": "https://huggingface.co/multilingual-tts/VITS-OpenBible-Punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-05-19",
+      "license": "cc-by-sa-4.0"
+    },
+    {
+      "title": "SampurNER_Punjabi_IndicBERTv2",
+      "url": "https://huggingface.co/prachuryyaIITG/SampurNER_Punjabi_IndicBERTv2",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-01-10",
+      "license": "mit"
+    },
+    {
+      "title": "whisper-punjabi-finetuned",
+      "url": "https://huggingface.co/Pro-Developer/whisper-punjabi-finetuned",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-09-26",
+      "license": null
+    },
+    {
+      "title": "slm-indic-punjabi-extended-llama-pretrained",
+      "url": "https://huggingface.co/prthmgoyl/slm-indic-punjabi-extended-llama-pretrained",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2025-04-16",
+      "license": null
+    },
+    {
+      "title": "Urdu-Punjabi-V2",
+      "url": "https://huggingface.co/RAFAY-484/Urdu-Punjabi-V2",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-01-28",
+      "license": "mit"
+    },
+    {
+      "title": "wav2vec-bert-punjabi-30000-model",
+      "url": "https://huggingface.co/Sajjo/wav2vec-bert-punjabi-30000-model",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-08-14",
+      "license": null
+    },
+    {
+      "title": "wav2vec-bert-punjabi-75000-model",
+      "url": "https://huggingface.co/Sajjo/wav2vec-bert-punjabi-75000-model",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2024-08-14",
+      "license": null
+    },
+    {
+      "title": "whisper-punjabi-large-v3",
+      "url": "https://huggingface.co/shikhadiw/whisper-punjabi-large-v3",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-01-12",
+      "license": null
+    },
+    {
+      "title": "Punjabi_Gurmukhi_to_Shahmukhi_Transliteration",
+      "url": "https://huggingface.co/SLPG/Punjabi_Gurmukhi_to_Shahmukhi_Transliteration",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-07-20",
+      "license": null
+    },
+    {
+      "title": "Punjabi_Shahmukhi_to_Gurmukhi_Transliteration",
+      "url": "https://huggingface.co/SLPG/Punjabi_Shahmukhi_to_Gurmukhi_Transliteration",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2024-07-20",
+      "license": null
+    },
+    {
+      "title": "whisper-punjabi-shahmukhi",
+      "url": "https://huggingface.co/sny2ksa/whisper-punjabi-shahmukhi",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-08-10",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "whisper-punjabi-shahmukhi-large",
+      "url": "https://huggingface.co/sny2ksa/whisper-punjabi-shahmukhi-large",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-08-11",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "whisper-punjabi-shahmukhi-v1",
+      "url": "https://huggingface.co/sny2ksa/whisper-punjabi-shahmukhi-v1",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-08-09",
+      "license": null
+    },
+    {
+      "title": "whisper-punjabi-shahmukhi-v3",
+      "url": "https://huggingface.co/sny2ksa/whisper-punjabi-shahmukhi-v3",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-08-10",
+      "license": null
+    },
+    {
+      "title": "indic-tiny-tts-punjabi",
+      "url": "https://huggingface.co/sulabhkatiyar/indic-tiny-tts-punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-11-02",
+      "license": "cc-by-4.0"
+    },
+    {
+      "title": "sarvavox-punjabi-v1",
+      "url": "https://huggingface.co/twomuchlabs/sarvavox-punjabi-v1",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-10-29",
+      "license": null
+    },
+    {
+      "title": "shruti-punjabi",
+      "url": "https://huggingface.co/udgamlabs/shruti-punjabi",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-11-06",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "Punjabi-Word2Vec-Embeddings",
+      "url": "https://huggingface.co/Wardatariqwt/Punjabi-Word2Vec-Embeddings",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2026-08-04",
+      "license": null
+    },
+    {
+      "title": "wav2vec2-large-xlsr-53-punjabi-ONNX",
+      "url": "https://huggingface.co/XDcobra/wav2vec2-large-xlsr-53-punjabi-ONNX",
+      "type": "model",
+      "evidence": "Publisher language tag pa",
+      "date": "2026-10-07",
+      "license": "apache-2.0"
+    },
+    {
+      "title": "punjabi-gemma-300m-emb",
+      "url": "https://huggingface.co/yasserrmd/punjabi-gemma-300m-emb",
+      "type": "model",
+      "evidence": "Language and task Punjabi",
+      "date": "2025-09-21",
+      "license": null
+    }
+  ]
+}
